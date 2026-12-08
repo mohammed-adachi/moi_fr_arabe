@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: "Cairo", "Tajawal", "IBM Plex Sans Arabic", sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #ffffff;
+  background-image: none;
+  color: #1e293b;
+}
+
+html[lang="fr"] body {
+  font-family: "Plus Jakarta Sans", "Cairo", sans-serif !important;
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: "PT Mono", monospace !important;
+}

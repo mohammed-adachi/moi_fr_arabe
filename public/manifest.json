@@ -1,0 +1,19 @@
+{
+  "short_name": "عبد الله بوزيان",
+  "name": "الموقع الشخصي لعبد الله بوزيان",
+  "description": "تقني متخصص في التنمية المعلوماتية ومطور ويب من سيدي قاسم، المغرب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0c0513",
+  "background_color": "#0c0513"
+}
